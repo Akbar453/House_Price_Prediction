@@ -1,0 +1,15 @@
+2026-07-18 23:56:41 | INFO | ==============================================================================
+2026-07-18 23:56:41 | INFO | HOUSE PRICES - MISSING VALUE PIPELINE
+2026-07-18 23:56:41 | INFO | ==============================================================================
+2026-07-18 23:56:41 | INFO | Train shape: (1460, 81)
+2026-07-18 23:56:41 | INFO | Test shape: (1459, 80)
+2026-07-18 23:56:41 | INFO | Train missing cells before treatment: 7829
+2026-07-18 23:56:41 | INFO | Test missing cells before treatment: 7878
+2026-07-18 23:56:42 | INFO | Applied 52 dataset-column fill actions.
+2026-07-18 23:56:42 | INFO | Train missing cells after treatment: 0
+2026-07-18 23:56:42 | INFO | Test missing cells after treatment: 0
+2026-07-18 23:56:42 | INFO | Processed train saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\missing\processed\train_missing_fixed.csv
+2026-07-18 23:56:42 | INFO | Processed test saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\missing\processed\test_missing_fixed.csv
+2026-07-18 23:56:42 | INFO | Strategy report saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\missing\reports\02_missing_strategy.csv
+2026-07-18 23:56:42 | INFO | Execution time: 1.44 seconds
+2026-07-18 23:56:42 | INFO | ==============================================================================

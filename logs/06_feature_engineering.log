@@ -1,0 +1,17 @@
+2026-07-19 00:00:07 | INFO | ==============================================================================
+2026-07-19 00:00:07 | INFO | HOUSE PRICES - FEATURE ENGINEERING PIPELINE
+2026-07-19 00:00:07 | INFO | ==============================================================================
+2026-07-19 00:14:17 | INFO | ==============================================================================
+2026-07-19 00:14:17 | INFO | HOUSE PRICES - FEATURE ENGINEERING PIPELINE
+2026-07-19 00:14:17 | INFO | ==============================================================================
+2026-07-19 00:14:17 | INFO | Train shape before: (1460, 81)
+2026-07-19 00:14:17 | INFO | Test shape before: (1459, 80)
+2026-07-19 00:14:18 | INFO | Engineered features created: 21
+2026-07-19 00:14:18 | INFO | Train shape after: (1460, 102)
+2026-07-19 00:14:18 | INFO | Test shape after: (1459, 101)
+2026-07-19 00:14:18 | INFO | Train missing values: 0
+2026-07-19 00:14:18 | INFO | Test missing values: 0
+2026-07-19 00:14:18 | INFO | Processed train saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\features\processed\train_feature_engineered.csv
+2026-07-19 00:14:18 | INFO | Processed test saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\features\processed\test_feature_engineered.csv
+2026-07-19 00:14:18 | INFO | Execution time: 0.23 seconds
+2026-07-19 00:14:18 | INFO | ==============================================================================

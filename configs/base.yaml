@@ -1,0 +1,9 @@
+project_name: house-prices-xgboost
+random_seed: 42
+target_column: SalePrice
+id_column: Id
+paths:
+  train: data/raw/train.csv
+  test: data/raw/test.csv
+  sample_submission: data/raw/sample_submission.csv
+  data_description: data/raw/data_description.txt

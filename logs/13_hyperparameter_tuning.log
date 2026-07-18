@@ -1,0 +1,20 @@
+2026-07-19 00:33:22 | INFO | ================================================================================
+2026-07-19 00:33:22 | INFO | HOUSE PRICES - XGBOOST HYPERPARAMETER TUNING
+2026-07-19 00:33:22 | INFO | ================================================================================
+2026-07-19 00:33:22 | INFO | Training shape: (1460, 323)
+2026-07-19 00:33:22 | INFO | CV folds: 5
+2026-07-19 00:33:22 | INFO | Random search iterations: 30
+2026-07-19 00:33:22 | INFO | Target transformation: log1p
+2026-07-19 00:33:22 | INFO | Total parameter combinations sampled: 30
+2026-07-19 00:35:30 | INFO | --------------------------------------------------------------------------------
+2026-07-19 00:35:30 | INFO | Best CV RMSLE: 0.125846
+2026-07-19 00:35:30 | INFO | Best parameters: {'subsample': 0.9, 'reg_lambda': 2.0, 'reg_alpha': 0.1, 'n_estimators': 500, 'min_child_weight': 3, 'max_depth': 3, 'learning_rate': 0.05, 'gamma': 0.0, 'colsample_bytree': 0.7}
+2026-07-19 00:35:30 | INFO | Full-train RMSE: 11708.8195
+2026-07-19 00:35:30 | INFO | Full-train MAE: 7826.1086
+2026-07-19 00:35:30 | INFO | Full-train R2: 0.9783
+2026-07-19 00:35:30 | INFO | Full-train RMSLE: 0.061886
+2026-07-19 00:35:30 | INFO | Best model saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\hyperparameter_tuning\artifacts\best_xgboost_model.pkl
+2026-07-19 00:35:30 | INFO | Search results saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\hyperparameter_tuning\reports\01_search_results.csv
+2026-07-19 00:35:30 | INFO | Execution time: 127.99 seconds
+2026-07-19 00:35:30 | INFO | Validation: PASSED
+2026-07-19 00:35:30 | INFO | ================================================================================

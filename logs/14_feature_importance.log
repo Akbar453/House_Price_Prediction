@@ -1,0 +1,20 @@
+2026-07-19 00:58:49 | INFO | ================================================================================
+2026-07-19 00:58:49 | INFO | HOUSE PRICES - XGBOOST FEATURE IMPORTANCE ANALYSIS
+2026-07-19 00:58:49 | INFO | ================================================================================
+2026-07-19 00:58:51 | INFO | Loaded tuned model with 323 features
+2026-07-19 00:58:54 | INFO | Non-zero gain features: 186
+2026-07-19 00:58:54 | INFO | Features required for 80% cumulative gain: 27
+2026-07-19 00:58:54 | INFO | Features required for 90% cumulative gain: 55
+2026-07-19 00:58:54 | INFO | Features required for 95% cumulative gain: 90
+2026-07-19 00:58:54 | INFO | Top five features by gain:
+2026-07-19 00:58:54 | INFO | TotalUsableArea | normalized gain: 0.122627
+2026-07-19 00:58:54 | INFO | OverallQual | normalized gain: 0.103356
+2026-07-19 00:58:54 | INFO | QualityLivingScore | normalized gain: 0.090782
+2026-07-19 00:58:54 | INFO | KitchenQual_TA | normalized gain: 0.050656
+2026-07-19 00:58:54 | INFO | FireplaceQu_NoFireplace | normalized gain: 0.043428
+2026-07-19 00:58:54 | INFO | All importance report saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\feature_importance\reports\01_all_feature_importance.csv
+2026-07-19 00:58:54 | INFO | Top-features report saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\feature_importance\reports\02_top_features.csv
+2026-07-19 00:58:54 | INFO | Plots saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\feature_importance\plots
+2026-07-19 00:58:54 | INFO | Execution time: 5.66 seconds
+2026-07-19 00:58:54 | INFO | Validation: PASSED
+2026-07-19 00:58:54 | INFO | ================================================================================

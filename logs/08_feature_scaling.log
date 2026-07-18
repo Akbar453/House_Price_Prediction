@@ -1,0 +1,15 @@
+2026-07-19 00:20:24 | INFO | ================================================================================
+2026-07-19 00:20:24 | INFO | HOUSE PRICES - FEATURE SCALING PIPELINE
+2026-07-19 00:20:24 | INFO | ================================================================================
+2026-07-19 00:20:24 | INFO | Encoded train shape: (1460, 323)
+2026-07-19 00:20:24 | INFO | Encoded test shape: (1459, 323)
+2026-07-19 00:20:24 | INFO | Numeric features to scale: 57
+2026-07-19 00:20:24 | INFO | One-hot features unchanged: 266
+2026-07-19 00:20:24 | INFO | Scaled train shape: (1460, 323)
+2026-07-19 00:20:24 | INFO | Scaled test shape: (1459, 323)
+2026-07-19 00:20:24 | INFO | Scaled train saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\scaling\processed\X_train_scaled.npz
+2026-07-19 00:20:24 | INFO | Scaled test saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\scaling\processed\X_test_scaled.npz
+2026-07-19 00:20:24 | INFO | Scaler saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\scaling\artifacts\numeric_standard_scaler.pkl
+2026-07-19 00:20:24 | INFO | Validation: PASSED
+2026-07-19 00:20:24 | INFO | Execution time: 0.15 seconds
+2026-07-19 00:20:24 | INFO | ================================================================================

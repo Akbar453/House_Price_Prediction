@@ -1,0 +1,18 @@
+2026-07-19 01:02:13 | INFO | ================================================================================
+2026-07-19 01:02:13 | INFO | HOUSE PRICES - SHAP EXPLAINABILITY PIPELINE
+2026-07-19 01:02:13 | INFO | ================================================================================
+2026-07-19 01:02:14 | INFO | Training shape: (1460, 323)
+2026-07-19 01:02:14 | INFO | Model output space: log1p(SalePrice)
+2026-07-19 01:02:14 | INFO | Rows selected for SHAP analysis: 500
+2026-07-19 01:02:18 | INFO | Top five SHAP features:
+2026-07-19 01:02:18 | INFO | TotalUsableArea | normalized SHAP importance: 0.180670
+2026-07-19 01:02:18 | INFO | QualityLivingScore | normalized SHAP importance: 0.115061
+2026-07-19 01:02:18 | INFO | OverallQual | normalized SHAP importance: 0.085641
+2026-07-19 01:02:18 | INFO | OverallHouseScore | normalized SHAP importance: 0.045543
+2026-07-19 01:02:18 | INFO | TotalBathrooms | normalized SHAP importance: 0.032544
+2026-07-19 01:02:18 | INFO | Global importance saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\shap\reports\01_global_shap_importance.csv
+2026-07-19 01:02:18 | INFO | Local explanations saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\shap\reports\02_local_explanations.csv
+2026-07-19 01:02:18 | INFO | SHAP plots saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\shap\plots
+2026-07-19 01:02:18 | INFO | Execution time: 4.96 seconds
+2026-07-19 01:02:18 | INFO | Validation: PASSED
+2026-07-19 01:02:18 | INFO | ================================================================================

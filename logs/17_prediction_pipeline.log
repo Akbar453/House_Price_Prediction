@@ -1,0 +1,16 @@
+2026-07-19 01:12:04 | INFO | ================================================================================
+2026-07-19 01:12:04 | INFO | HOUSE PRICES - PRODUCTION PREDICTION PIPELINE
+2026-07-19 01:12:04 | INFO | ================================================================================
+2026-07-19 01:12:06 | INFO | Loaded model: house-prices-xgboost
+2026-07-19 01:12:06 | INFO | Test matrix shape: (1459, 323)
+2026-07-19 01:12:06 | INFO | Expected feature count: 323
+2026-07-19 01:12:06 | INFO | Target inverse transformation: expm1
+2026-07-19 01:12:06 | INFO | Predictions generated: 1459
+2026-07-19 01:12:06 | INFO | Minimum prediction: 36270.30
+2026-07-19 01:12:06 | INFO | Maximum prediction: 544947.98
+2026-07-19 01:12:06 | INFO | Mean prediction: 177771.84
+2026-07-19 01:12:06 | INFO | Predictions saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\prediction_pipeline\predictions\test_predictions.csv
+2026-07-19 01:12:06 | INFO | Validation report saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\prediction_pipeline\reports\prediction_validation.csv
+2026-07-19 01:12:06 | INFO | Execution time: 2.35 seconds
+2026-07-19 01:12:06 | INFO | Validation: PASSED
+2026-07-19 01:12:06 | INFO | ================================================================================

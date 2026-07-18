@@ -1,0 +1,18 @@
+2026-07-19 00:16:38 | INFO | ================================================================================
+2026-07-19 00:16:38 | INFO | HOUSE PRICES - CATEGORICAL ENCODING PIPELINE V2
+2026-07-19 00:16:38 | INFO | ================================================================================
+2026-07-19 00:16:38 | INFO | Train shape before encoding: (1460, 102)
+2026-07-19 00:16:38 | INFO | Test shape before encoding: (1459, 101)
+2026-07-19 00:16:38 | INFO | Dense CSV saving disabled by configuration.
+2026-07-19 00:16:38 | INFO | Numeric columns: 57
+2026-07-19 00:16:38 | INFO | Categorical columns: 43
+2026-07-19 00:16:38 | INFO | Encoded feature columns: 323
+2026-07-19 00:16:38 | INFO | Encoded train shape: (1460, 323)
+2026-07-19 00:16:38 | INFO | Encoded test shape: (1459, 323)
+2026-07-19 00:16:38 | INFO | Categorical columns with unseen test values: 0
+2026-07-19 00:16:38 | INFO | Sparse train saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\encoding\processed\X_train_encoded.npz
+2026-07-19 00:16:38 | INFO | Sparse test saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\encoding\processed\X_test_encoded.npz
+2026-07-19 00:16:38 | INFO | Encoder saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\encoding\artifacts\one_hot_encoder.pkl
+2026-07-19 00:16:38 | INFO | Validation: PASSED
+2026-07-19 00:16:38 | INFO | Execution time: 0.27 seconds
+2026-07-19 00:16:38 | INFO | ================================================================================

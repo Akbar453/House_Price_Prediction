@@ -1,0 +1,11 @@
+2026-07-19 01:05:03 | INFO | ================================================================================
+2026-07-19 01:05:03 | INFO | HOUSE PRICES - FINAL MODEL SAVING AND PACKAGING
+2026-07-19 01:05:03 | INFO | ================================================================================
+2026-07-19 01:05:06 | INFO | Validated tuned model with 323 features
+2026-07-19 01:05:07 | INFO | Packaged files with checksums: 7
+2026-07-19 01:05:07 | INFO | Bundle directory: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\model_package\house_prices_xgboost_bundle
+2026-07-19 01:05:07 | INFO | ZIP package: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\model_package\house_prices_xgboost_bundle.zip
+2026-07-19 01:05:07 | INFO | ZIP size: 0.19 MB
+2026-07-19 01:05:07 | INFO | Execution time: 3.89 seconds
+2026-07-19 01:05:07 | INFO | Validation: PASSED
+2026-07-19 01:05:07 | INFO | ================================================================================

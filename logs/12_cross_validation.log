@@ -1,0 +1,23 @@
+2026-07-19 00:30:24 | INFO | ================================================================================
+2026-07-19 00:30:24 | INFO | HOUSE PRICES - XGBOOST CROSS-VALIDATION PIPELINE
+2026-07-19 00:30:24 | INFO | ================================================================================
+2026-07-19 00:30:24 | INFO | Training shape: (1460, 323)
+2026-07-19 00:30:24 | INFO | Number of folds: 5
+2026-07-19 00:30:24 | INFO | Target transformation: log1p
+2026-07-19 00:30:31 | INFO | Fold 1/5 | RMSE: 25051.6182 | MAE: 14970.2167 | R2: 0.9182 | RMSLE: 0.132238 | Best iteration: 1033
+2026-07-19 00:30:37 | INFO | Fold 2/5 | RMSE: 26945.1480 | MAE: 13974.6265 | R2: 0.8932 | RMSLE: 0.111516 | Best iteration: 849
+2026-07-19 00:30:39 | INFO | Fold 3/5 | RMSE: 39563.5351 | MAE: 19392.0585 | R2: 0.7167 | RMSLE: 0.165774 | Best iteration: 161
+2026-07-19 00:30:43 | INFO | Fold 4/5 | RMSE: 26128.4954 | MAE: 15311.1328 | R2: 0.8913 | RMSLE: 0.124326 | Best iteration: 580
+2026-07-19 00:30:49 | INFO | Fold 5/5 | RMSE: 19924.1000 | MAE: 13019.0890 | R2: 0.9241 | RMSLE: 0.105983 | Best iteration: 720
+2026-07-19 00:30:49 | INFO | --------------------------------------------------------------------------------
+2026-07-19 00:30:49 | INFO | Mean Validation RMSE: 27522.5794 ± 7264.7101
+2026-07-19 00:30:49 | INFO | Mean Validation RMSLE: 0.127967 ± 0.023531
+2026-07-19 00:30:49 | INFO | Overall OOF RMSE: 28279.2006
+2026-07-19 00:30:49 | INFO | Overall OOF MAE: 15333.4247
+2026-07-19 00:30:49 | INFO | Overall OOF R2: 0.8732
+2026-07-19 00:30:49 | INFO | Overall OOF RMSLE: 0.129687
+2026-07-19 00:30:49 | INFO | Fold metrics saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\cross_validation\reports\01_fold_metrics.csv
+2026-07-19 00:30:49 | INFO | OOF predictions saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\cross_validation\predictions\oof_predictions.csv
+2026-07-19 00:30:49 | INFO | Execution time: 25.06 seconds
+2026-07-19 00:30:49 | INFO | Validation: PASSED
+2026-07-19 00:30:49 | INFO | ================================================================================

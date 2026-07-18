@@ -1,0 +1,18 @@
+2026-07-19 00:23:49 | INFO | ================================================================================
+2026-07-19 00:23:49 | INFO | HOUSE PRICES - DECISION TREE REGRESSION PIPELINE
+2026-07-19 00:23:49 | INFO | ================================================================================
+2026-07-19 00:23:49 | INFO | Full training shape: (1460, 323)
+2026-07-19 00:23:49 | INFO | Target transformation: log1p
+2026-07-19 00:23:49 | INFO | Model parameters: {'criterion': 'squared_error', 'splitter': 'best', 'max_depth': 12, 'min_samples_split': 10, 'min_samples_leaf': 5, 'max_features': None, 'random_state': 42}
+2026-07-19 00:23:49 | INFO | Train shape: (1168, 323)
+2026-07-19 00:23:49 | INFO | Validation shape: (292, 323)
+2026-07-19 00:23:49 | INFO | Tree depth: 12
+2026-07-19 00:23:49 | INFO | Tree leaves: 181
+2026-07-19 00:23:49 | INFO | Train RMSE: 17349.0925 | MAE: 10675.5351 | R2: 0.9495 | RMSLE: 0.088453
+2026-07-19 00:23:49 | INFO | Validation RMSE: 36466.4063 | MAE: 23377.9198 | R2: 0.8266 | RMSLE: 0.185133
+2026-07-19 00:23:49 | INFO | Model saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\decision_tree\artifacts\decision_tree_regressor.pkl
+2026-07-19 00:23:49 | INFO | Feature importance saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\decision_tree\reports\02_feature_importance.csv
+2026-07-19 00:23:49 | INFO | Validation predictions saved to: C:\Users\Administrator\Desktop\house-prices-xgboost-stepwise\outputs\decision_tree\predictions\validation_predictions.csv
+2026-07-19 00:23:49 | INFO | Execution time: 0.14 seconds
+2026-07-19 00:23:49 | INFO | Validation: PASSED
+2026-07-19 00:23:49 | INFO | ================================================================================
